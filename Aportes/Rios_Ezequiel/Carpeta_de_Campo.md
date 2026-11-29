@@ -9,3 +9,7 @@ Armé la primera versión de la carpeta de campo del proyecto.
 ## 30/09/2026 - Imágenes y actualización (4 h):
 
 Seguí con la carpeta de campo: le agregué imágenes y la actualicé hasta esa fecha.
+
+## 20/10/2026 - Más información (3 h):
+
+Le agregué información nueva a la carpeta de campo.
