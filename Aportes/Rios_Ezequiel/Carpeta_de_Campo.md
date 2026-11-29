@@ -17,3 +17,7 @@ Le agregué información nueva a la carpeta de campo.
 ## 23/10/2026 - Cambios (2 h):
 
 Agregué más información y cambié algunas partes de la carpeta.
+
+## 06/11/2026 - Correcciones (2 h):
+
+Hice correcciones en la carpeta de campo y en el manual de usuario.
