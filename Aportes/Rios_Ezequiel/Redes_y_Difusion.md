@@ -5,3 +5,7 @@ Instagram del proyecto: [@proyectomoon2026](https://www.instagram.com/proyectomo
 ## 22/04/2026 - Cuenta de Instagram (2 h):
 
 Con Patricio Luna armamos la cuenta de Instagram de MOON. Patricio creó la cuenta y escribió las descripciones, y yo hice las publicaciones.
+
+## 27/10/2026 - Nuevas publicaciones para Instagram (2 h):
+
+Hice nuevas publicaciones para la cuenta de Instagram del proyecto.
