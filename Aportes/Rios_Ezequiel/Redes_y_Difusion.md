@@ -9,3 +9,7 @@ Con Patricio Luna armamos la cuenta de Instagram de MOON. Patricio creó la cuen
 ## 27/10/2026 - Nuevas publicaciones para Instagram (2 h):
 
 Hice nuevas publicaciones para la cuenta de Instagram del proyecto.
+
+## 14/11/2026 - Difusión en LinkedIn (2 h):
+
+Publiqué el proyecto en LinkedIn para difundirlo.
