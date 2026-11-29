@@ -13,3 +13,7 @@ Seguí con la carpeta de campo: le agregué imágenes y la actualicé hasta esa 
 ## 20/10/2026 - Más información (3 h):
 
 Le agregué información nueva a la carpeta de campo.
+
+## 23/10/2026 - Cambios (2 h):
+
+Agregué más información y cambié algunas partes de la carpeta.
