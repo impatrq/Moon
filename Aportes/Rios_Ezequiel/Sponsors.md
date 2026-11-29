@@ -17,3 +17,15 @@ Con Patricio Luna conseguimos que La Stickeria Zona Sur sea sponsor del proyecto
 ## 23/10/2026 - Retiro de los calcos en Lanús (2 h):
 
 Con Patricio Luna fuimos a Lanús a buscar los calcos.
+
+## Sponsors del proyecto:
+
+Conseguí los tres sponsors de MOON.
+
+<table align="center">
+<tr>
+<td align="center"><img src="../../Imagenes/Sponsors/stickeria.jpg" alt="La Stickeria Zona Sur" width="90%"/><br><b>La Stickeria Zona Sur</b></td>
+<td align="center"><img src="../../Imagenes/Sponsors/vinkaz.jpg" alt="VINKAZ" width="90%"/><br><b>VINKAZ</b><br><a href="https://www.instagram.com/vinkaz.ind/">@vinkaz.ind</a></td>
+<td align="center"><img src="../../Imagenes/Sponsors/medical_solutions.jpg" alt="Medical Solutions" width="90%"/><br><b>Medical Solutions</b><br>Servicio de enfermería a domicilio</td>
+</tr>
+</table>
