@@ -9,3 +9,7 @@
 ## 09/11/2026 - Video de presentación (4 h):
 
 Hice el video de presentación del proyecto.
+
+## 14/11/2026 - Correcciones del video (2 h):
+
+Corregí el video de presentación.
