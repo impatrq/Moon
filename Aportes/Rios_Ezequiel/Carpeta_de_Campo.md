@@ -5,3 +5,7 @@ La carpeta de campo es el registro escrito del proyecto. Abajo están las veces 
 ## 23/09/2026 - Primera versión (3 h):
 
 Armé la primera versión de la carpeta de campo del proyecto.
+
+## 30/09/2026 - Imágenes y actualización (4 h):
+
+Seguí con la carpeta de campo: le agregué imágenes y la actualicé hasta esa fecha.
