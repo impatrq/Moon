@@ -33,3 +33,20 @@ Acá está el registro de lo que hice en MOON durante 2026. Mis tareas principal
 - Luna Patricio
 - Ríos Cabral Ezequiel
 - Torrico Lucas
+
+## Resumen de horas:
+
+| Tema | Tareas | Horas |
+| --- | --- | --- |
+| Redes y difusión | 3 | 6 |
+| Sponsors | 4 | 6,5 |
+| Investigación | 2 | 2 |
+| Placa en KiCad | 4 | 9 |
+| Carpeta de campo | 4 | 12 |
+| Carpeta de campo y manual (correcciones) | 1 | 2 |
+| Diseño gráfico | 4 | 11 |
+| Manual de usuario | 2 | 4 |
+| Video | 2 | 6 |
+| **Total** | **26** | **58,5** |
+
+Las horas salen de las tarjetas de Trello.
