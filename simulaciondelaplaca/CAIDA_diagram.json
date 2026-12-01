@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "author": "MOON - 7°1 Avionica Comision C",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-c3-devkitm-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-mpu6050", "id": "imu", "top": -120, "left": 190, "attrs": {} },
+    { "type": "wokwi-led", "id": "led", "top": 40, "left": -130, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 130, "left": -140, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "imu:VCC", "esp:3V3.1", "red", [] ],
+    [ "imu:GND", "esp:GND.1", "black", [] ],
+    [ "imu:SDA", "esp:8", "blue", [] ],
+    [ "imu:SCL", "esp:9", "gold", [] ],
+    [ "esp:4", "r1:1", "orange", [] ],
+    [ "r1:2", "led:A", "orange", [] ],
+    [ "led:C", "esp:GND.3", "black", [] ]
+  ],
+  "dependencies": {}
+}
